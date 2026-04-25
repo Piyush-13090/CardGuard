@@ -81,7 +81,7 @@ npm run dev
 
 ## 🌐 Live Deployment
 
-- **Frontend**: [cardguard-web.vercel.app](https://your-vercel-url.vercel.app)
+- **Frontend**: [cardguard-web.vercel.app](https://card-guard.vercel.app/)
 - **API**: [cardguard-api.onrender.com](https://your-render-url.onrender.com)
 
 ---
