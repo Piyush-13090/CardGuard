@@ -1,0 +1,42 @@
+# ─── Python ───
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+
+# ─── Virtual Environments ───
+venv/
+.venv/
+env/
+.env/
+
+# ─── IDE / Editor ───
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ─── Model Artifacts (large) ───
+# Uncomment below if model is stored in cloud/DVC instead of git
+# models/*.pkl
+
+# ─── Data ───
+data/*.csv
+*.csv
+!data/.gitkeep
+
+# ─── OS ───
+Thumbs.db
+.DS_Store
+
+# ─── Logs & Temp ───
+*.log
+tmp/
+temp/
